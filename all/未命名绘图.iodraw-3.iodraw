@@ -37,6 +37,11 @@
         <mxCell id="d2URU_k7Faq2OxvJQuSp-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2URU_k7Faq2OxvJQuSp-1" target="7ZDt-_clihWbEij9ydsG-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="d2URU_k7Faq2OxvJQuSp-16" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="d2URU_k7Faq2OxvJQuSp-10">
+          <mxGeometry x="-0.05" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="d2URU_k7Faq2OxvJQuSp-1" value="报价" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="260" y="160" width="110" height="30" as="geometry" />
         </mxCell>
@@ -48,6 +53,20 @@
         </mxCell>
         <mxCell id="d2URU_k7Faq2OxvJQuSp-13" value="点击“取消报价”" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="d2URU_k7Faq2OxvJQuSp-12">
           <mxGeometry x="0.05" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2URU_k7Faq2OxvJQuSp-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2URU_k7Faq2OxvJQuSp-7" target="7ZDt-_clihWbEij9ydsG-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="205" />
+              <mxPoint x="590" y="320" />
+              <mxPoint x="85" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d2URU_k7Faq2OxvJQuSp-15" value="点击“重新报价”" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="d2URU_k7Faq2OxvJQuSp-14">
+          <mxGeometry x="0.0361" y="4" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
