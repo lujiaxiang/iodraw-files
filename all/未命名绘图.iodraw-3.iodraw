@@ -23,6 +23,15 @@
         <mxCell id="7ZDt-_clihWbEij9ydsG-1" value="保存" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="30" y="210" width="110" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="d2URU_k7Faq2OxvJQuSp-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2URU_k7Faq2OxvJQuSp-1" target="d2URU_k7Faq2OxvJQuSp-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2URU_k7Faq2OxvJQuSp-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2URU_k7Faq2OxvJQuSp-1" target="d2URU_k7Faq2OxvJQuSp-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d2URU_k7Faq2OxvJQuSp-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2URU_k7Faq2OxvJQuSp-1" target="7ZDt-_clihWbEij9ydsG-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="d2URU_k7Faq2OxvJQuSp-1" value="报价" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="260" y="160" width="110" height="30" as="geometry" />
         </mxCell>
@@ -30,7 +39,7 @@
           <mxGeometry x="260" y="260" width="110" height="30" as="geometry" />
         </mxCell>
         <mxCell id="d2URU_k7Faq2OxvJQuSp-7" value="完成报价" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="440" y="200" width="110" height="30" as="geometry" />
+          <mxGeometry x="450" y="210" width="110" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
