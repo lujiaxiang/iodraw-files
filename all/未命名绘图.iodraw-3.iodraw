@@ -37,7 +37,7 @@
         <mxCell id="d2URU_k7Faq2OxvJQuSp-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d2URU_k7Faq2OxvJQuSp-1" target="7ZDt-_clihWbEij9ydsG-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="d2URU_k7Faq2OxvJQuSp-16" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="d2URU_k7Faq2OxvJQuSp-10">
+        <mxCell id="d2URU_k7Faq2OxvJQuSp-16" value="点击“重新报价”" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="d2URU_k7Faq2OxvJQuSp-10">
           <mxGeometry x="-0.05" y="2" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
