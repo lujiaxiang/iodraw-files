@@ -7,8 +7,8 @@
         <mxCell id="7ZDt-_clihWbEij9ydsG-1" value="保存" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="30" y="210" width="110" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="d2URU_k7Faq2OxvJQuSp-1" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="190" y="160" width="110" height="30" as="geometry" />
+        <mxCell id="d2URU_k7Faq2OxvJQuSp-1" value="报价" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="160" width="110" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
